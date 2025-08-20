@@ -1,0 +1,29 @@
+{
+    "postdata": {
+        "firstname": "Jim",
+        "lastname": "Brown",
+        "totalprice": 111,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2018-01-01",
+            "checkout": "2019-01-01"
+        },
+        "additionalneeds": "Breakfast"
+    },
+    "enc":{
+        "Authorization": "Basic YWRtaW46cGFzc3dvcmQxMjM="
+    },
+    "putdata":{
+        "firstname": "Akhil",
+        "lastname": "Reddy",
+        "totalprice": 643,
+        "depositpaid": true,
+        "bookingdates": { "checkin": "2016-05-06", "checkout": "2024-01-17" },
+        "additionalneeds": "lunch"
+    },
+    "patchdata":{
+        "firstname": "Nikhil",
+        "lastname": "Reddyyy",
+        "bookingdates": { "checkin": "2003-04-25", "checkout": "2003-04-29" }
+    }
+}
