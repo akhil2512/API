@@ -21,7 +21,7 @@ test("PUT Method", async ({request}) => {
 })
 
 test.only("PUT Method using json file", async ({request}) => {
-    const response = await request.put("https://restful-booker.herokuapp.com/booking/3", {
+    const response = await request.put("https://restful-booker.herokuapp.com/booking/3532", {
         headers:inputdata.enc,
         data: inputdata.putdata
     });

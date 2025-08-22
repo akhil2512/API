@@ -17,7 +17,7 @@ test("PATCH Method", async ({request}) => {
 })
 
 test.only("PATCH Method using json file", async ({request}) => {
-    const response = await request.patch("https://restful-booker.herokuapp.com/booking/5", {
+    const response = await request.patch("https://restful-booker.herokuapp.com/booking/3532", {
         headers: inputdata.enc,
         data: inputdata.patchdata
     });

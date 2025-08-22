@@ -1,5 +1,6 @@
 import { test, expect } from "playwright/test";
 
+
 test("API Concept", async ({ request, page }) => {
     const response = await request.post("https://rahulshettyacademy.com/api/ecom/auth/login", {
         data: {
@@ -35,9 +36,9 @@ test("Heroku", async ({ request, page }) => {
 })
 
 
-test('Get Data', async ({ request }) => {
-    const response = await request.get('https://restful-booker.herokuapp.com/booking/5')
+test.only('Get Data', async ({ request }) => {
+    const response = await request.get("https://www.mcom-171.tbe.zeus.fds.com/shop/featured/24seven-comfort-apparel")
 
-    console.log(await response.json())
+    console.log(await response)
 
 })
